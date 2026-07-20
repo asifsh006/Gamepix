@@ -1,0 +1,8 @@
+{
+  "name": "Arcade Hub & AI Gaming Portal",
+  "description": "An immersive gaming portal featuring instant-play HTML5 arcade games, custom profiles, achievements, and an interactive Gemini-powered AI Game Companion & dynamic text RPG adventure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
